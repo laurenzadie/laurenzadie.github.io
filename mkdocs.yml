@@ -1,0 +1,35 @@
+site_name: Lauren Zadie
+site_url: https://laurenzadie.github.io/
+
+theme:
+  name: material
+  palette:
+    # light mode
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to dark mode
+    # dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Resume: resume.md
+  - Portfolio: portfolio.md
+  - Contact: contact.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences
+
+extra_css:
+  - assets/custom.css
