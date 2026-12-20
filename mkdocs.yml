@@ -3,6 +3,9 @@ site_url: https://laurenzadie.github.io/
 
 theme:
   name: material
+  icon: 
+    logo: material/ferris-wheel
+  favicon: assets/favicon.png
   features:
     - navigation.tabs
     - navigation.top
