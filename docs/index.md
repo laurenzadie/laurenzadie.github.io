@@ -48,7 +48,7 @@ I'm a civil engineering student at BYU (graduating April 2027) and an Engineer i
 <div class="contact-links" markdown>
 
 [:material-email: lweimer18@gmail.com](mailto:lweimer18@gmail.com){ .md-button }
-[:fontawesome-brands-linkedin: LinkedIn](www.linkedin.com/in/lauren-weimer-47622b2a2){ .md-button }
+[:fontawesome-brands-linkedin: LinkedIn](https://www.linkedin.com/in/lauren-weimer-47622b2a2){ .md-button }
 
 </div>
 
