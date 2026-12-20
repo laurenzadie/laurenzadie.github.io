@@ -15,7 +15,7 @@ hide:
 I'm a civil engineering student at BYU (graduating April 2027) and an Engineer in Training. I spent five seasons at Cedar Point, where I supervised a team and handled guest concerns in a high-volume park, so I know how a park runs from the guest's side. In my engineering internships, I've drafted 30+ site, grading, and utility plan sets in Civil 3D and AutoCAD. I'm looking for a role in theme park design or management where I can combine technical design with a real understanding of the guest experience.
 
 [View my portfolio](portfolio.md){ .md-button .md-button--primary }
-[Download my resume](assets/resume.pdf){ .md-button }
+[View my resume](resume.md){ .md-button }
 
 </div>
 
